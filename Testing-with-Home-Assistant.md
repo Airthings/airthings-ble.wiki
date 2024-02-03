@@ -39,4 +39,4 @@ Here are a couple of things you can do to test the integration:
 2. Go to the [integration page](http://localhost:8123/config/integrations/dashboard)
 3. You should see a suggestion to add the Airthings integration (if not, you can add it manually)
 4. Follow the instructions to add the integration
-5. Compare the values with app or web interface
+5. Compare the values with the app or web interface
