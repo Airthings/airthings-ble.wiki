@@ -35,7 +35,7 @@ hass -c config --skip-pip-packages airthings-ble
 
 Here are a couple of things you can do to test the integration:
 
-1. Remember to have a device nearby using Bluetooth (devices using the Airthings Smartlink are supported)
+1. Remember to have a device nearby using Bluetooth (devices using the Airthings Smartlink will not work)
 2. Go to the [integration page](http://localhost:8123/config/integrations/dashboard)
 3. You should see a suggestion to add the Airthings integration (if not, you can add it manually)
 4. Follow the instructions to add the integration
